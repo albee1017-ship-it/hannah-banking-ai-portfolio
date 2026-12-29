@@ -2271,3 +2271,27 @@ button,
     border-top: 0;
     margin-top: 0;
     padding-top: 0; }
+
+/* 側邊欄：縮小間距讓內容一個畫面放得下 */
+#sidebar > .inner > * {
+  margin-bottom: 1.5em;
+  padding-bottom: 1.5em; }
+#sidebar > .inner > *:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0; }
+#sidebar #menu ul a, #sidebar #menu ul span {
+  padding: 0.35em 0; }
+#sidebar #menu ul li {
+  margin-top: 0.35em;
+  padding-top: 0.35em; }
+#sidebar #menu ul li:first-child {
+  margin-top: 0;
+  padding-top: 0; }
+
+/* 寬螢幕：側邊欄固定不跟著捲動；視窗太矮時才可單獨捲動，避免內容被切掉 */
+@media screen and (min-width: 1281px) {
+  #sidebar > .inner {
+    position: sticky;
+    top: 0;
+    max-height: 100vh;
+    overflow-y: auto; } }
